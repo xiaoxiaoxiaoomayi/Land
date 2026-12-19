@@ -1,0 +1,7 @@
+{
+  "entries": [
+    { "id": 1, "text": "OK" },
+    { "id": 2, "text": "Cancel" },
+    { "id": 3, "text": "Time left: {0}" }
+  ]
+}
